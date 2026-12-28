@@ -1,5 +1,7 @@
   story is clear
-  Acceptance crieteria defined
+  Acceptance criteria defined
   stakeholder identified
   
-  
+  Story implemented 
+  tested
+  Documented
